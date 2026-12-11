@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Earning King</title>
+  <link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@500;600;700&amp;family=Poppins:wght@400;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-database-compat.js"></script>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script>
+    (function () {
+      var tg0 = window.Telegram && window.Telegram.WebApp;
+      if (!tg0 || !tg0.CloudStorage) return;
+      if (tg0.isVersionAtLeast && tg0.isVersionAtLeast('6.9')) return;
+      var cs = tg0.CloudStorage, p = '__tg_cs_', mem = {};
+      var r = function (k) { try { var v = localStorage.getItem(p + k); return v == null ? '' : v; } catch (e) { return mem[k] || ''; } };
+      var w = function (k, v) { try { localStorage.setItem(p + k, String(v)); } catch (e) { mem[k] = String(v); } };
+      var d = function (k) { try { localStorage.removeItem(p + k); } catch (e) { delete mem[k]; } };
+      try {
+        cs.setItem = function (k, v, cb) { w(String(k), v); if (cb) cb(null, true); return cs; };
+        cs.getItem = function (k, cb) { if (cb) cb(null, r(String(k))); return cs; };
+        cs.getItems = function (ks, cb) { var o = {}; (ks || []).forEach(function (k) { o[String(k)] = r(String(k)); }); if (cb) cb(null, o); return cs; };
+        cs.removeItem = function (k, cb) { d(String(k)); if (cb) cb(null, true); return cs; };
+        cs.removeItems = function (ks, cb) { (ks || []).forEach(function (k) { d(String(k)); }); if (cb) cb(null, true); return cs; };
+        cs.getKeys = function (cb) { var out = []; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k && k.indexOf(p) === 0) out.push(k.slice(p.length)); } } catch (e) { out = Object.keys(mem); } if (cb) cb(null, out); return cs; };
+      } catch (e) {}
+    })();
+  </script>
+  <script src="https://api.adsun.io/sdk.js"></script>
+  <script src="https://ad.gigapub.tech/script?id=9494" data-giga-project="9494" async></script>
+
+  <style>
+    :root{--primary:#6C5CE7;--secondary:#A29BFE;--bg:#F0F3F8;--surface:#FFF;--text:#2D3436;--danger:#ff4757;--success:#00b894;}
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins','Noto Sans Bengali',sans-serif;}
+    body{background:var(--bg);color:var(--text);padding-bottom:90px;-webkit-tap-highlight-color:transparent;}
+    #app{max-width:480px;margin:0 auto;min-height:100vh;position:relative;display:none;transition:filter .25s ease;}
+    #app.blurred{filter:blur(10px);}
+
+    .page-section{display:none;animation:fadeIn 0.3s ease;}
+    .page-section.active{display:block;}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+
+    .loader-overlay{position:fixed;inset:0;z-index:9999;display:flex;justify-content:center;align-items:center;flex-direction:column;background:radial-gradient(1200px 700px at 20% 20%, rgba(108,92,231,.35), transparent 55%),radial-gradient(900px 600px at 80% 70%, rgba(0,184,148,.22), transparent 50%),linear-gradient(135deg,#05060a,#0b0d18 40%, #090a12);overflow:hidden;}
+    .loader-card{position:relative;z-index:2;width:min(360px,92vw);border-radius:26px;padding:24px 22px 20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 80px rgba(0,0,0,.55);backdrop-filter:blur(14px);text-align:center;}
+    .loader-core{position:relative;width:96px;height:96px;margin:6px auto 14px;display:grid;place-items:center;}
+    .core-spin{position:absolute;inset:-4px;border-radius:50%;border:4px solid transparent;border-top-color:#facc15;border-right-color:var(--secondary);animation:spin 1s linear infinite;}
+    .core-logo{width:74px;height:74px;border-radius:50%;overflow:hidden;border:2px solid rgba(250,204,21,.85);box-shadow:0 8px 24px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;background:#090a12;}
+    .core-logo img{width:100%;height:100%;object-fit:cover;display:block;}
+    @keyframes spin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+    .loader-title{color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:6px;}
+    .loader-sub{color:rgba(255,255,255,.78);font-weight:600;font-size:.85rem;line-height:1.4;}
+
+    .header{background:linear-gradient(180deg,#4b3ee0,#6C5CE7);padding:22px 22px 82px;border-radius:0 0 40px 40px;color:#fff;box-shadow:0 15px 30px rgba(108,92,231,.35);position:relative;}
+    .brand-bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.16);position:relative;z-index:2;}
+    .brand-left{display:flex;align-items:center;gap:10px;}
+    .brand-logo{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid #facc15;box-shadow:0 4px 12px rgba(0,0,0,.25);background:#000;}
+    .brand-name{font-size:1rem;font-weight:800;letter-spacing:.3px;color:#fff;}
+    .top-bar{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2;}
+    .user-pill{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.15);padding:6px 15px 6px 6px;border-radius:50px;border:1px solid rgba(255,255,255,.2);}
+    .user-pill img{width:44px;height:44px;border-radius:50%;border:2px solid #fff;object-fit:cover;background:#4b3ee0;}
+    .user-info h3{font-size:.95rem;font-weight:700;line-height:1.15;}
+    .user-info p{font-size:.72rem;opacity:.85;}
+    .support-btn{background:rgba(255,255,255,.2);color:#fff;width:40px;height:40px;border-radius:50%;border:none;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+
+    .balance-card{background:linear-gradient(135deg,#f7f3ff,#e3d6ff);width:88%;margin:-65px auto 20px;padding:24px;border-radius:24px;box-shadow:0 18px 35px rgba(76,62,224,.28);text-align:center;position:relative;z-index:10;color:#3b2b6b;border:2px solid rgba(255,255,255,.9);}
+    .bal-title{font-size:.75rem;text-transform:uppercase;color:rgba(59,43,107,.7);letter-spacing:1.2px;font-weight:700;}
+    .bal-amt{font-size:2.4rem;font-weight:800;color:#3b2b6b;margin:4px 0;}
+    .currency{color:#e67e22;font-size:1.15rem;}
+    .stats{display:flex;justify-content:space-between;margin-top:16px;padding-top:16px;border-top:1px dashed rgba(93,71,163,.3);}
+    .stat-box h4{font-size:1.05rem;color:#3b2b6b;margin-bottom:2px;}
+    .stat-box p{font-size:.75rem;color:rgba(59,43,107,.8);font-weight:600;}
+
+    .db-alert{margin:0 20px 16px;padding:14px 16px;border-radius:16px;background:#fff3cd;color:#664d03;border:1px solid #ffecb5;font-size:.82rem;line-height:1.45;display:none;}
+    .db-alert.show{display:block;}
+
+    .sec-head{font-size:1.05rem;font-weight:800;margin:20px 0 12px;color:var(--text);display:flex;align-items:center;gap:10px;padding:0 20px;}
+    .sec-head i{color:var(--primary);}
+
+    .ad-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0 20px;}
+    .ad-card{position:relative;overflow:hidden;padding:3px;border-radius:20px;border:none;background:transparent;cursor:pointer;box-shadow:0 10px 22px rgba(0,0,0,.08);height:124px;}
+    .ad-card::before{content:"";position:absolute;top:50%;left:50%;width:200%;aspect-ratio:1/1;background:conic-gradient(from 0deg,#ff9a3d,#ff5e7a,#4f8cff,#38d6ff,#00b894,#ff9a3d);animation:spinBorder 4.5s linear infinite;transform:translate(-50%,-50%) rotate(0deg);pointer-events:none;}
+    @keyframes spinBorder{from{transform:translate(-50%,-50%) rotate(0deg);}to{transform:translate(-50%,-50%) rotate(360deg);}}
+    .ad-inner{position:relative;z-index:1;border-radius:17px;padding:12px 10px;text-align:center;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;}
+    .ad-inner i.slot-ico{font-size:1.65rem;display:block;}
+    .ad-inner h4{font-size:.88rem;font-weight:800;color:#111827;margin:0;}
+    .ad-inner .reward-row{font-size:.76rem;font-weight:800;color:#111827;display:inline-flex;align-items:center;gap:5px;}
+    .ad-inner .progress-txt{font-size:.72rem;font-weight:600;color:#4b5563;}
+    .slot-1 .ad-inner{background:linear-gradient(145deg,#fff7f0,#ffe5d0);} .slot-1 .slot-ico,.slot-1 .coin-ico{color:#ff8b3d;}
+    .slot-2 .ad-inner{background:linear-gradient(145deg,#edf5ff,#dde6ff);} .slot-2 .slot-ico,.slot-2 .coin-ico{color:#4f8cff;}
+    .slot-3 .ad-inner{background:linear-gradient(145deg,#f2fffa,#dcfff2);} .slot-3 .slot-ico,.slot-3 .coin-ico{color:#00b894;}
+    .slot-4 .ad-inner{background:linear-gradient(145deg,#fff2fb,#ffe0f3);} .slot-4 .slot-ico,.slot-4 .coin-ico{color:#e84393;}
+    .ad-card.disabled{opacity:.55;filter:grayscale(1);pointer-events:none;}
+
+    .task-list{display:flex;flex-direction:column;gap:12px;padding:0 20px 30px;}
+    .task-item{background:var(--surface);padding:14px;border-radius:18px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 12px rgba(0,0,0,.04);}
+    .task-left{display:flex;align-items:center;gap:12px;}
+    .task-icon{width:44px;height:44px;border-radius:12px;object-fit:cover;background:#f0f3f8;}
+    .task-info h4{font-size:.92rem;font-weight:700;}
+    .task-info small{color:#00b894;font-weight:700;font-size:.8rem;}
+    .btn-act{padding:10px 18px;border-radius:50px;border:none;font-weight:700;font-size:.8rem;cursor:pointer;min-width:88px;}
+    .btn-start{background:var(--text);color:#fff;}
+    .btn-wait{background:#ffeaa7;color:#d63031;cursor:not-allowed;}
+    .btn-claim{background:var(--primary);color:#fff;}
+
+    .premium-card{background:var(--surface);margin:0 20px 15px;padding:20px;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,0.05);}
+    .card-title{font-size:1.05rem;font-weight:800;margin-bottom:12px;color:var(--text);display:flex;align-items:center;gap:10px;}
+    .ref-link-box{background:rgba(108,92,231,0.08);padding:14px;border-radius:12px;font-size:.86rem;word-break:break-all;margin-bottom:14px;border:1px dashed var(--primary);text-align:center;font-weight:700;color:var(--primary);}
+    .flex-btns{display:flex;gap:10px;}
+    .btn-blue{flex:1;background:linear-gradient(135deg,#0984e3,#74b9ff);color:#fff;padding:12px;border-radius:12px;border:none;font-weight:700;cursor:pointer;}
+    .btn-dark{background:var(--text);color:#fff;padding:12px 16px;border-radius:12px;border:none;font-weight:700;cursor:pointer;}
+    .btn-red{background:linear-gradient(135deg,#ff4757,#ff6b81);width:100%;padding:14px;border-radius:12px;color:#fff;font-weight:700;border:none;margin-top:10px;cursor:pointer;}
+    .ref-list-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;}
+    .ref-count-pill{background:#eef2ff;color:#4f46e5;font-size:.74rem;font-weight:800;padding:4px 10px;border-radius:999px;}
+    .ref-user-list{display:flex;flex-direction:column;border:1px solid #e2e8f0;border-radius:14px;overflow:hidden;background:#fff;}
+    .ref-user-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 12px;border-bottom:1px solid #f1f5f9;}
+    .ref-user-row:last-child{border-bottom:none;}
+    .ref-user-left{display:flex;align-items:center;gap:10px;min-width:0;flex:1;}
+    .ref-serial{width:26px;height:26px;border-radius:50%;background:#eef2ff;color:#4f46e5;font-size:.76rem;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+    .ref-user-avatar{width:34px;height:34px;border-radius:50%;object-fit:cover;background:#f1f5f9;flex-shrink:0;}
+    .ref-user-meta{min-width:0;}
+    .ref-user-name{font-size:.86rem;font-weight:700;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+    .ref-user-sub{font-size:.7rem;color:#64748b;font-weight:600;}
+    .ref-bonus-wrap{text-align:right;flex-shrink:0;}
+    .ref-bonus-badge{display:inline-flex;align-items:center;gap:4px;background:#ecfdf5;border:1px solid #a7f3d0;color:#047857;font-size:.76rem;font-weight:800;padding:4px 9px;border-radius:8px;}
+    .ref-bonus-note{font-size:.64rem;font-weight:700;color:#059669;margin-top:2px;}
+    .ref-empty{background:#f8fafc;border:1px dashed #cbd5e1;border-radius:12px;padding:16px 12px;text-align:center;font-size:.8rem;color:#475569;line-height:1.5;}
+    .input-group{margin-bottom:14px;}
+    .input-group select,.input-group input{width:100%;padding:13px;border:1px solid #e1e1e1;border-radius:12px;font-size:.95rem;background:#f9f9f9;outline:none;font-weight:600;}
+    .btn-main{width:100%;padding:14px;border-radius:12px;background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;border:none;font-size:.98rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;}
+
+    .min-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 6px;margin-bottom:14px;text-align:center;}
+    .min-summary small{display:block;font-size:.66rem;color:#64748b;font-weight:600;}
+    .min-summary b{font-size:.76rem;color:#1e293b;font-weight:800;}
+    .binance-box{display:none;background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:12px;margin-bottom:14px;}
+    .binance-box.show{display:block;}
+    .pkg-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;}
+    .pkg-chip{padding:6px 10px;border-radius:8px;border:1px solid #f59e0b;background:#fff;color:#92400e;font-size:.74rem;font-weight:700;cursor:pointer;}
+    .pkg-chip.active{background:#d97706;color:#fff;border-color:#d97706;}
+
+    .leaderboard-title{text-align:center;font-weight:900;font-size:1.25rem;color:var(--text);margin-top:16px;}
+    .podium-container{display:flex;justify-content:center;align-items:flex-end;gap:8px;margin:95px 12px 24px;}
+    .podium-item{text-align:center;display:flex;flex-direction:column;align-items:center;position:relative;background:#fff;padding:16px 8px 10px;border-radius:18px;box-shadow:0 8px 20px rgba(0,0,0,0.06);width:31%;}
+    .podium-img{width:52px;height:52px;border-radius:50%;border:3px solid #ddd;object-fit:cover;background:#f0f3f8;position:absolute;top:-28px;}
+    .crown{position:absolute;top:-54px;font-size:1.6rem;}
+    .rank-name{font-size:.8rem;font-weight:800;color:#333;margin-top:24px;margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;}
+    .rank-1{z-index:10;transform:translateY(-14px);width:35%;border:2px solid rgba(255,215,0,.5);}
+    .rank-1 .podium-img{width:64px;height:64px;border-color:#ffd700;top:-34px;}
+    .rank-1 .crown{color:#ffd700;font-size:2rem;top:-64px;}
+    .rank-2 .podium-img{border-color:#c0c0c0;} .rank-2 .crown{color:#c0c0c0;}
+    .rank-3 .podium-img{border-color:#cd7f32;} .rank-3 .crown{color:#cd7f32;}
+    .leader-list{padding:0 20px 30px;}
+    .leader-row{display:flex;align-items:center;justify-content:space-between;background:#fff;padding:12px 14px;border-radius:14px;margin-bottom:10px;box-shadow:0 4px 12px rgba(0,0,0,0.03);border:1px solid #eef0f5;}
+    .leader-left{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.9rem;}
+    .leader-left img{width:40px;height:40px;border-radius:50%;object-fit:cover;}
+
+    .nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:92%;max-width:420px;background:#2d3436;display:flex;justify-content:space-around;padding:12px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.28);z-index:100;}
+    .nav button{background:none;border:none;color:rgba(255,255,255,.5);font-size:1.3rem;cursor:pointer;min-width:44px;min-height:40px;}
+    .nav button.active{color:#fff;}
+
+    .toast{position:fixed;top:24px;left:50%;transform:translateX(-50%);background:#2d3436;color:#fff;padding:10px 22px;border-radius:30px;font-size:.86rem;opacity:0;transition:.25s;z-index:10000;font-weight:600;pointer-events:none;}
+    .toast.show{opacity:1;}
+
+    .bonus-overlay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;z-index:12000;padding:18px;background:rgba(0,0,0,.45);backdrop-filter:blur(8px);}
+    .bonus-overlay.show{display:flex;}
+    .bonus-card{width:100%;max-width:400px;border-radius:24px;background:linear-gradient(135deg,#111827,#1f2937);padding:22px 20px;color:#e5e7eb;text-align:center;}
+    .bonus-title{font-size:1.2rem;font-weight:800;margin-bottom:8px;color:#fff;}
+    .bonus-sub{font-size:.85rem;opacity:.85;margin-bottom:14px;line-height:1.4;}
+    .bonus-amt{font-size:2.1rem;font-weight:900;color:#facc15;margin-bottom:14px;}
+    .bonus-actions{display:flex;flex-direction:column;gap:10px;}
+    .bonus-btn{width:100%;border:none;border-radius:14px;padding:13px;font-weight:800;font-size:.95rem;cursor:pointer;}
+    .bonus-claim{background:linear-gradient(135deg,#6C5CE7,#A29BFE);color:#fff;}
+    .bonus-close{background:rgba(255,255,255,.1);color:#e5e7eb;}
+  </style>
+<script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
+<body>
+  <div id="loader" class="loader-overlay">
+    <div class="loader-card">
+      <div class="loader-core"><div class="core-spin"></div><div class="core-logo"><img src="data:image/jpeg;base64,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" alt="Earning King Logo" /></div></div>
+      <div class="loader-title">Loading Earning King...</div>
+      <div class="loader-sub">আপনার ডেটা প্রস্তুত হচ্ছে… একটু অপেক্ষা করুন</div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast">Alert</div>
+
+  <div id="bonusOverlay" class="bonus-overlay">
+    <div class="bonus-card">
+      <div class="bonus-title">আজকের বোনাস নিন!</div>
+      <div class="bonus-sub" id="bonusSubText">বোনাস নিতে হলে আপনাকে প্রথমে ২টি ছোট অ্যাড সম্পূর্ণ দেখতে হবে।</div>
+      <div class="bonus-amt"><span id="bonusAmt">20</span> <span class="currency">TK</span></div>
+      <div class="bonus-actions">
+        <button id="btnClaimBonus" class="bonus-btn bonus-claim" onclick="claimDailyBonus()">Watch Ads &amp; Claim</button>
+        <button id="btnCancelBonus" class="bonus-btn bonus-close" onclick="hideBonus()">Cancel (Later)</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="app">
+    <div class="header">
+      <div class="brand-bar">
+        <div class="brand-left">
+          <img src="data:image/jpeg;base64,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" alt="Earning King" class="brand-logo" />
+          <span class="brand-name">Earning King</span>
+        </div>
+        <button class="support-btn" onclick="openSupport()" aria-label="Support"><i class="fas fa-headset"></i></button>
+      </div>
+      <div class="top-bar">
+        <div class="user-pill">
+          <img id="u-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%234b3ee0'/%3E%3Ctext x='32' y='40' text-anchor='middle' fill='white' font-family='sans-serif' font-size='26' font-weight='bold'%3EU%3C/text%3E%3C/svg%3E" alt="User" />
+          <div class="user-info"><h3 id="u-name">...</h3><p id="u-id">...</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="balance-card">
+      <div class="bal-title">Total Balance</div>
+      <div class="bal-amt"><span id="u-bal">0.00</span> <span class="currency">TK</span></div>
+      <div class="stats">
+        <div class="stat-box"><h4 id="u-earn">0.00</h4><p>Earned</p></div>
+        <div class="stat-box"><h4 id="u-ref">0</h4><p>Referrals</p></div>
+      </div>
+    </div>
+
+    <div id="db-alert" class="db-alert"></div>
+
+    <div id="page-home" class="page-section active">
+      <div class="sec-head"><i class="fas fa-gift"></i> Daily Rewards</div>
+      <div style="padding: 0 20px 12px;">
+        <button class="btn-main" onclick="showBonus()" style="background: linear-gradient(135deg, #00b894, #00cec9);">Open Daily Bonus</button>
+      </div>
+      <div class="sec-head"><i class="fas fa-play-circle"></i> Daily Ads</div>
+      <p style="padding: 0 20px 12px; font-size: .88rem; font-weight: 600; color: #1e293b; line-height: 1.5;">প্রতি স্লটে <strong id="ad-limit-txt" style="color:#4f46e5;">100</strong>টি অ্যাড দেখলে <strong id="ad-reward-txt" style="color:#047857;">12 TK (১২ টাকা)</strong> পাবেন — <span id="ad-limit-txt-2">100</span>টি কমপ্লিট করলেই টাকা যোগ হবে।</p>
+      <div id="ad-area" class="ad-grid"></div>
+      <div class="sec-head"><i class="fas fa-tasks"></i> Tasks</div>
+      <div id="task-area" class="task-list"></div>
+    </div>
+
+    <div id="page-referral" class="page-section">
+      <div class="premium-card">
+        <div class="card-title"><i class="fas fa-link" style="color:#0984e3;"></i> Your Referral Link</div>
+        <p style="font-size:0.85rem;color:#555;margin-bottom:12px;font-weight:600;">এই লিংকটি শেয়ার করুন। বন্ধুরা যোগ দিলে আপনি <b id="ref-bonus-txt" style="color:var(--primary);">5 TK</b> পাবেন।</p>
+        <div class="ref-link-box" id="ref-link-text">Loading...</div>
+        <div class="flex-btns">
+          <button class="btn-blue" onclick="shareLink()">শেয়ার করুন</button>
+          <button class="btn-dark" onclick="copyLink()">Copy</button>
+        </div>
+      </div>
+      <div class="premium-card">
+        <div class="ref-list-head">
+          <div class="card-title" style="margin-bottom:0;"><i class="fas fa-users" style="color:#00b894;"></i> আমার রেফার তালিকা</div>
+          <span class="ref-count-pill" id="ref-list-count">মোট 0 জন</span>
+        </div>
+        <div id="ref-history-list"></div>
+      </div>
+      <div class="premium-card">
+        <div class="card-title"><i class="fas fa-video" style="color:#ff4757;"></i> টিউটোরিয়াল</div>
+        <p style="font-size:0.85rem;color:#555;">কাজ বুঝতে ভিডিওটি দেখে নিন।</p>
+        <button class="btn-red" onclick="openTutorial()">টিউটোরিয়াল ভিডিও দেখুন</button>
+      </div>
+    </div>
+
+    <div id="page-leaderboard" class="page-section">
+      <div class="leaderboard-title" id="lb-heading">Daily Top Referrers</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:14px 20px 0;background:#e2e8f0;padding:5px;border-radius:14px;">
+        <button type="button" class="lb-tab" data-mode="daily" onclick="setLeaderMode('daily', this)" style="padding:9px 6px;border:none;border-radius:10px;font-weight:700;font-size:.75rem;cursor:pointer;background:#fff;color:#4f46e5;">ডেইলি রেফার</button>
+        <button type="button" class="lb-tab" data-mode="monthly" onclick="setLeaderMode('monthly', this)" style="padding:9px 6px;border:none;border-radius:10px;font-weight:700;font-size:.75rem;cursor:pointer;background:transparent;color:#475569;">মাসিক রেফার</button>
+        <button type="button" class="lb-tab" data-mode="earners" onclick="setLeaderMode('earners', this)" style="padding:9px 6px;border:none;border-radius:10px;font-weight:700;font-size:.75rem;cursor:pointer;background:transparent;color:#475569;">টপ আর্নার্স</button>
+      </div>
+      <div class="podium-container" id="podium-area"></div>
+      <div class="leader-list" id="leader-list-area"></div>
+    </div>
+
+    <div id="page-withdraw" class="page-section">
+      <div class="premium-card">
+        <div class="card-title"><i class="fas fa-wallet" style="color:var(--primary);"></i> Withdraw Funds</div>
+        <div class="min-summary">
+          <div><small>বিকাশ সর্বনিম্ন</small><b id="sum-bkash">50 TK</b></div>
+          <div><small>নগদ সর্বনিম্ন</small><b id="sum-nagad">50 TK</b></div>
+          <div><small>বাইনান্স সর্বনিম্ন</small><b id="sum-binance">120 TK</b></div>
+        </div>
+        <div class="input-group"><select id="wd-method" onchange="onWithdrawMethodChange()"><option value="">Select Method</option></select></div>
+        <div id="binance-box" class="binance-box">
+          <div style="display:flex;justify-content:space-between;font-size:.76rem;font-weight:800;color:#92400e;">
+            <span>Binance USD রেট</span>
+            <span id="binance-rate-txt">120 TK = $1.00 USD</span>
+          </div>
+          <div id="binance-pkgs" class="pkg-chips"></div>
+        </div>
+        <div class="input-group"><input type="text" id="wd-account" placeholder="bKash / Nagad Number বা Binance UID/Email" /></div>
+        <div class="input-group">
+          <input type="number" id="wd-amount" oninput="updateBinancePreview()" placeholder="Amount" />
+          <div id="binance-usd-preview" style="font-size:.78rem;font-weight:800;color:#047857;margin-top:6px;display:none;"></div>
+        </div>
+        <button class="btn-main" onclick="requestWithdraw()">Request Withdraw</button>
+        <div style="font-size:0.8rem;color:#ff4757;text-align:center;margin-top:14px;font-weight:700;" id="wd-notice">Minimum withdraw: 50 TK</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav">
+    <button class="active nav-item" onclick="switchTab('home', this)" aria-label="Home"><i class="fas fa-home"></i></button>
+    <button class="nav-item" onclick="switchTab('referral', this)" aria-label="Referral"><i class="fas fa-users"></i></button>
+    <button class="nav-item" onclick="switchTab('leaderboard', this)" aria-label="Leaderboard"><i class="fas fa-trophy"></i></button>
+    <button class="nav-item" onclick="switchTab('withdraw', this)" aria-label="Withdraw"><i class="fas fa-wallet"></i></button>
+  </div>
+
+  <script>
+    const FALLBACK_AVATAR = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%236C5CE7'/%3E%3Ctext x='32' y='40' text-anchor='middle' fill='white' font-family='sans-serif' font-size='26' font-weight='bold'%3EU%3C/text%3E%3C/svg%3E";
+    const firebaseConfig = {
+      "apiKey": "AIzaSyDd1TI6Lf4OxqSMyJII_g-TxSiK4gaY2Do",
+      "authDomain": "earning-king-6085d.firebaseapp.com",
+      "databaseURL": "https://earning-king-6085d-default-rtdb.asia-southeast1.firebasedatabase.app/",
+      "projectId": "earning-king-6085d",
+      "storageBucket": "earning-king-6085d.firebasestorage.app",
+      "messagingSenderId": "429440073159",
+      "appId": "1:429440073159:web:165e678f1f76e8b8866de2"
+};
+
+    let db = null;
+    try {
+      if (typeof firebase !== 'undefined') {
+        if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+        db = firebase.database();
+      }
+    } catch (e) {
+      console.error('Firebase init failed:', e);
+    }
+
+    const tg = (window.Telegram && window.Telegram.WebApp) ? window.Telegram.WebApp : null;
+    if (tg) {
+      if (tg.CloudStorage && !(tg.isVersionAtLeast && tg.isVersionAtLeast('6.9'))) {
+        const cs = tg.CloudStorage, p = '__tg_cs_', mem = {};
+        const r = k => { try { const v = localStorage.getItem(p + k); return v == null ? '' : v; } catch (e) { return mem[k] || ''; } };
+        const w = (k, v) => { try { localStorage.setItem(p + k, String(v)); } catch (e) { mem[k] = String(v); } };
+        const d = k => { try { localStorage.removeItem(p + k); } catch (e) { delete mem[k]; } };
+        try {
+          cs.setItem = (k, v, cb) => { w(String(k), v); if (cb) cb(null, true); return cs; };
+          cs.getItem = (k, cb) => { if (cb) cb(null, r(String(k))); return cs; };
+          cs.getItems = (ks, cb) => { const o = {}; (ks || []).forEach(k => { o[String(k)] = r(String(k)); }); if (cb) cb(null, o); return cs; };
+          cs.removeItem = (k, cb) => { d(String(k)); if (cb) cb(null, true); return cs; };
+          cs.removeItems = (ks, cb) => { (ks || []).forEach(k => d(String(k))); if (cb) cb(null, true); return cs; };
+          cs.getKeys = cb => { let out = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.indexOf(p) === 0) out.push(k.slice(p.length)); } } catch (e) { out = Object.keys(mem); } if (cb) cb(null, out); return cs; };
+        } catch (e) {}
+      }
+      try { tg.ready(); tg.expand(); } catch (e) {}
+    }
+
+    const DEFAULT_BOT_CONFIG = {
+      botUsername: 'EarningKingBot',
+      miniAppShortName: 'app',
+      currencySymbol: 'TK',
+      refBonus: 5,
+      dailyBonusAmount: 20,
+      dailyAdLimit: 100,
+      slotCompleteReward: 12,
+      minWithdraw: 50,
+      minWithdrawBkash: 50,
+      minWithdrawNagad: 50,
+      minWithdrawBinance: 120,
+      binanceTkPerUsd: 120,
+      binancePackages: [{ tk: 120, usd: 1 }, { tk: 600, usd: 5 }, { tk: 1200, usd: 10 }],
+      paymentMethods: ['বিকাশ (bKash)', 'নগদ (Nagad)', 'বাইনান্স (Binance)'],
+      adSlots: [{ network: 'adsun', id: '50436' }, { network: 'none', id: '' }, { network: 'none', id: '' }, { network: 'none', id: '' }],
+      webTasks: {}
+    };
+
+    const RECOMMENDED_RULES = JSON.stringify({
+      rules: {
+        config: { ".read": true, ".write": true },
+        users: { ".read": true, ".write": true },
+        withdrawals: { ".read": true, ".write": true }
+      }
+    }, null, 2);
+
+    function resolveTelegramUser() {
+      let u = (tg && tg.initDataUnsafe && tg.initDataUnsafe.user) ? tg.initDataUnsafe.user : null;
+      if (!u || !u.id) {
+        try {
+          const rawInit = (tg && tg.initData) ? tg.initData : '';
+          const fromInit = rawInit ? new URLSearchParams(rawInit).get('user') : null;
+          const hashQs = window.location.hash ? window.location.hash.replace(/^[?#]+/, '') : '';
+          const tgWebAppData = hashQs ? new URLSearchParams(hashQs).get('tgWebAppData') : null;
+          const fromHash = tgWebAppData ? new URLSearchParams(tgWebAppData).get('user') : null;
+          const userJson = fromInit || fromHash;
+          if (userJson) u = JSON.parse(userJson);
+        } catch (e) {}
+      }
+      if (u && u.id) {
+        return { id: String(u.id), first_name: u.first_name || 'User', photo_url: u.photo_url || '' };
+      }
+      return { id: '123456', first_name: 'Guest User', photo_url: '' };
+    }
+
+    const PENDING_REF_KEY = '__ek_pending_ref';
+    function getStoredRef() {
+      try {
+        return sessionStorage.getItem(PENDING_REF_KEY) || localStorage.getItem(PENDING_REF_KEY) || null;
+      } catch (e) { return null; }
+    }
+    function clearStoredRef() {
+      try { sessionStorage.removeItem(PENDING_REF_KEY); localStorage.removeItem(PENDING_REF_KEY); } catch (e) {}
+    }
+
+    function normalizeRefInput(raw) {
+      if (!raw) return null;
+      let cleaned = String(raw).trim();
+      if (!cleaned) return null;
+      if (/%[0-9A-Fa-f]{2}/.test(cleaned)) {
+        try { cleaned = decodeURIComponent(cleaned).trim(); } catch (e) {}
+      }
+      if (/^(https?:\/\/|t\.me\/)/i.test(cleaned) || cleaned.includes('startapp=') || cleaned.includes('tgWebAppStartParam=')) {
+        const qsPart = cleaned.includes('?') ? cleaned.slice(cleaned.indexOf('?') + 1) : cleaned;
+        try {
+          const p = new URLSearchParams(qsPart.replace(/^[?#]+/, ''));
+          const ext = p.get('startapp') || p.get('tgWebAppStartParam') || p.get('start_param') || p.get('start') || p.get('ref');
+          if (ext && ext.trim()) cleaned = ext.trim();
+        } catch (e) {}
+      }
+      if (/^(ref_|r_)/i.test(cleaned)) {
+        const stripped = cleaned.replace(/^(ref_|r_)/i, '').trim();
+        if (stripped) cleaned = stripped;
+      }
+      return cleaned || null;
+    }
+
+    function extractRefBy(currentUserId) {
+      function pickFromQs(qs) {
+        if (!qs) return null;
+        try {
+          const p = new URLSearchParams(String(qs).replace(/^[?#]+/, ''));
+          const direct = p.get('tgWebAppStartParam') || p.get('start_param') || p.get('startapp') || p.get('start') || p.get('ref');
+          if (direct && direct.trim()) return direct.trim();
+          const webData = p.get('tgWebAppData');
+          if (webData) {
+            const inner = new URLSearchParams(webData);
+            const nested = inner.get('start_param') || inner.get('tgWebAppStartParam') || inner.get('startapp') || inner.get('start') || inner.get('ref');
+            if (nested && nested.trim()) return nested.trim();
+          }
+        } catch (e) {}
+        return null;
+      }
+      let raw = (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) ? String(tg.initDataUnsafe.start_param).trim() : null;
+      if (!raw && tg && tg.initData) raw = pickFromQs(tg.initData);
+      if (!raw && window.location.search) raw = pickFromQs(window.location.search);
+      if (!raw && window.location.hash) raw = pickFromQs(window.location.hash);
+      if (!raw) raw = getStoredRef();
+      const cleaned = normalizeRefInput(raw);
+      if (!cleaned || String(cleaned) === String(currentUserId)) return null;
+      return String(cleaned);
+    }
+
+    let appState = { user: { id: '123456', name: 'Guest User', balance: 0, totalEarned: 0, referrals: 0, dailyAds: {}, taskHistory: {} }, config: Object.assign({}, DEFAULT_BOT_CONFIG) };
+    let isBooted = false;
+    let tgUser = resolveTelegramUser();
+    (function captureInitialRef() {
+      try {
+        const detected = extractRefBy(tgUser.id);
+        if (detected) {
+          try {
+            sessionStorage.setItem(PENDING_REF_KEY, detected);
+            localStorage.setItem(PENDING_REF_KEY, detected);
+          } catch (e) {}
+        }
+      } catch (e) {}
+    })();
+
+    function bootApp(errorMsg) {
+      if (!isBooted) {
+        isBooted = true;
+        document.getElementById('loader').style.display = 'none';
+        document.getElementById('app').style.display = 'block';
+        updateTextElements();
+        renderAds();
+        renderTasks();
+      }
+      const box = document.getElementById('db-alert');
+      if (errorMsg) {
+        box.innerHTML = '';
+        const txt = document.createElement('div');
+        txt.innerText = errorMsg;
+        box.appendChild(txt);
+        if (String(errorMsg).toLowerCase().includes('permission')) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.style.cssText = 'margin-top:8px;padding:8px 12px;border:none;border-radius:10px;background:#92400e;color:#fff;font-weight:700;font-size:.78rem;cursor:pointer;';
+          btn.innerText = 'Copy Firebase Rules';
+          btn.onclick = () => {
+            navigator.clipboard.writeText(RECOMMENDED_RULES).then(() => toast('Firebase Rules কপি হয়েছে!')).catch(() => toast('Copy failed'));
+          };
+          box.appendChild(btn);
+        }
+        box.classList.add('show');
+      } else {
+        box.classList.remove('show');
+      }
+    }
+
+    function toast(msg) {
+      const t = document.getElementById('toast');
+      t.innerText = msg; t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 3000);
+    }
+    function todayStr() { return new Date().toISOString().slice(0, 10); }
+    function roundNum(v) { return Math.round(Number(v || 0) * 100) / 100; }
+    function escHtml(v) {
+      return String(v == null ? '' : v)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function normalizeUrl(raw) {
+      const s = String(raw || '').trim();
+      if (!s) return '';
+      if (s.startsWith('@')) return 'https://t.me/' + s.slice(1).replace(/\s+/g, '');
+      if (/^https?:\/\//i.test(s) || /^tg:\/\//i.test(s)) return s;
+      return 'https://' + s.replace(/^\/+/, '');
+    }
+
+    function isRealTelegram() {
+      return Boolean(tg && ((tg.initData && tg.initData.length > 0) || (tg.platform && tg.platform !== 'unknown')));
+    }
+
+    function openSafeUrl(raw) {
+      const url = normalizeUrl(raw);
+      if (!url) return false;
+      if (isRealTelegram()) {
+        try {
+          if (/^https?:\/\/t\.me\//i.test(url) && tg && tg.openTelegramLink) {
+            tg.openTelegramLink(url);
+            return true;
+          }
+          if (tg && tg.openLink) {
+            tg.openLink(url);
+            return true;
+          }
+        } catch (e) {}
+      }
+      const a = document.createElement('a');
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      return true;
+    }
+
+    function isBinance(method) {
+      const m = String(method || '').toLowerCase();
+      return m.includes('binance') || m.includes('বাইনান্স');
+    }
+
+    function getMethodMin(method) {
+      const fallback = Number(appState.config.minWithdraw || 50);
+      const m = String(method || '').toLowerCase();
+      if (m.includes('bkash') || m.includes('বিকাশ')) return Number(appState.config.minWithdrawBkash != null ? appState.config.minWithdrawBkash : fallback);
+      if (m.includes('nagad') || m.includes('নগদ')) return Number(appState.config.minWithdrawNagad != null ? appState.config.minWithdrawNagad : fallback);
+      if (isBinance(method)) return Number(appState.config.minWithdrawBinance != null ? appState.config.minWithdrawBinance : 120);
+      return fallback;
+    }
+
+    function getBinancePackages() {
+      const pkgs = appState.config.binancePackages;
+      if (Array.isArray(pkgs) && pkgs.length > 0) return pkgs;
+      return [{ tk: 120, usd: 1 }, { tk: 600, usd: 5 }, { tk: 1200, usd: 10 }];
+    }
+
+    function calcBinanceUsd(amountTk) {
+      const tk = Number(amountTk);
+      if (!isFinite(tk) || tk <= 0) return 0;
+      const exact = getBinancePackages().find(p => p && Number(p.tk) === tk && Number(p.usd) > 0);
+      if (exact) return roundNum(exact.usd);
+      const rate = Number(appState.config.binanceTkPerUsd || 120);
+      return rate > 0 ? roundNum(tk / rate) : 0;
+    }
+
+    function switchTab(tabId, el) {
+      document.querySelectorAll('.page-section').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+      document.getElementById('page-' + tabId).classList.add('active');
+      el.classList.add('active');
+      if (tabId === 'leaderboard') loadLeaderboard();
+      if (tg && tg.isVersionAtLeast && tg.isVersionAtLeast('6.1') && tg.HapticFeedback) tg.HapticFeedback.impactOccurred('light');
+    }
+
+    const gigaLoadPromises = {};
+    function isGigapubReady(cleanId) {
+      if (typeof window.showGiga !== 'function') return false;
+      if (window.__gigaLoadedProjectId === cleanId) return true;
+      if (document.querySelector('script[data-giga-project="' + cleanId + '"]')) {
+        window.__gigaLoadedProjectId = cleanId;
+        return true;
+      }
+      return false;
+    }
+    function ensureGigapubLoaded(projectId) {
+      const cleanId = String(projectId || '').trim();
+      if (!cleanId) {
+        return Promise.reject(new Error('Admin Panel থেকে GigaPub Project ID সেট করুন!'));
+      }
+      if (isGigapubReady(cleanId)) {
+        return Promise.resolve();
+      }
+      if (gigaLoadPromises[cleanId]) return gigaLoadPromises[cleanId];
+
+      const endpoints = [
+        'https://ad.gigapub.tech/script?id=' + encodeURIComponent(cleanId),
+        'https://ru-ad.gigapub.tech/script?id=' + encodeURIComponent(cleanId)
+      ];
+
+      const p = new Promise((resolve, reject) => {
+        let idx = 0;
+        function tryNext() {
+          if (typeof window.showGiga === 'function' && window.__gigaLoadedProjectId === cleanId) {
+            resolve();
+            return;
+          }
+          if (idx >= endpoints.length) {
+            reject(new Error('GigaPub স্ক্রিপ্ট লোড হয়নি (Project ID বা AdBlocker চেক করুন)'));
+            return;
+          }
+          const url = endpoints[idx++];
+          const oldEl = document.querySelector('script[data-giga-src="' + url + '"]');
+          if (oldEl) oldEl.remove();
+
+          const sc = document.createElement('script');
+          sc.async = true;
+          sc.src = url;
+          sc.dataset.gigaProject = cleanId;
+          sc.dataset.gigaSrc = url;
+
+          let settled = false;
+          const timer = setTimeout(() => {
+            if (settled) return;
+            settled = true;
+            sc.onload = null;
+            sc.onerror = null;
+            sc.remove();
+            tryNext();
+          }, 5000);
+
+          sc.onload = () => {
+            if (settled) return;
+            settled = true;
+            clearTimeout(timer);
+            if (typeof window.showGiga === 'function') {
+              window.__gigaLoadedProjectId = cleanId;
+              resolve();
+            } else {
+              setTimeout(() => {
+                if (typeof window.showGiga === 'function') {
+                  window.__gigaLoadedProjectId = cleanId;
+                  resolve();
+                } else {
+                  tryNext();
+                }
+              }, 150);
+            }
+          };
+
+          sc.onerror = () => {
+            if (settled) return;
+            settled = true;
+            clearTimeout(timer);
+            sc.remove();
+            tryNext();
+          };
+
+          (document.head || document.body).appendChild(sc);
+        }
+        tryNext();
+      }).finally(() => {
+        delete gigaLoadPromises[cleanId];
+      });
+
+      gigaLoadPromises[cleanId] = p;
+      return p;
+    }
+
+    function preloadAds() {
+      const slots = appState.config.adSlots || [];
+      slots.forEach(slot => {
+        if (!slot) return;
+        if (slot.network === 'monetag' && slot.id && !document.querySelector('script[data-zone="' + slot.id + '"]')) {
+          const sc = document.createElement('script'); sc.src = '//libtl.com/sdk.js'; sc.dataset.zone = slot.id; sc.dataset.sdk = 'show_' + slot.id; document.body.appendChild(sc);
+        } else if (slot.network === 'adsgram' && !document.getElementById('adsg-script')) {
+          const sc = document.createElement('script'); sc.id = 'adsg-script'; sc.src = 'https://sad.adsgram.ai/js/sad.min.js'; document.body.appendChild(sc);
+        } else if (slot.network === 'gigapub') {
+          const cleanId = String(slot.id || '').trim();
+          if (cleanId) ensureGigapubLoaded(cleanId).catch(() => {});
+        } else if (slot.network === 'adsun' && !window.Adsun && !document.getElementById('adsun-script') && !document.querySelector('script[src*="api.adsun.io/sdk.js"]')) {
+          const sc = document.createElement('script'); sc.id = 'adsun-script'; sc.src = 'https://api.adsun.io/sdk.js'; document.body.appendChild(sc);
+        }
+      });
+    }
+
+    function onWithdrawMethodChange() {
+      const method = document.getElementById('wd-method').value;
+      const sym = appState.config.currencySymbol || 'TK';
+      const minVal = getMethodMin(method);
+      const accInput = document.getElementById('wd-account');
+      const amtInput = document.getElementById('wd-amount');
+      const box = document.getElementById('binance-box');
+
+      accInput.placeholder = isBinance(method) ? 'Binance Pay ID / UID / Email' : '01XXXXXXXXX (Account Number)';
+      amtInput.placeholder = 'Minimum ' + minVal + ' ' + sym;
+      document.getElementById('wd-notice').innerText = appState.config.withdrawNotice || ('Minimum withdraw (' + (method || 'Selected') + '): ' + minVal + ' ' + sym);
+
+      if (isBinance(method)) {
+        box.classList.add('show');
+        const rate = Number(appState.config.binanceTkPerUsd || 120);
+        document.getElementById('binance-rate-txt').innerText = rate + ' ' + sym + ' = $1.00 USD';
+        const pkgsEl = document.getElementById('binance-pkgs');
+        pkgsEl.innerHTML = '';
+        getBinancePackages().forEach(p => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'pkg-chip' + (Number(amtInput.value) === Number(p.tk) ? ' active' : '');
+          b.innerText = p.tk + ' ' + sym + ' = $' + p.usd;
+          b.onclick = () => { amtInput.value = p.tk; updateBinancePreview(); onWithdrawMethodChange(); };
+          pkgsEl.appendChild(b);
+        });
+      } else {
+        box.classList.remove('show');
+      }
+      updateBinancePreview();
+    }
+
+    function updateBinancePreview() {
+      const method = document.getElementById('wd-method').value;
+      const amt = Number(document.getElementById('wd-amount').value);
+      const prevEl = document.getElementById('binance-usd-preview');
+      if (isBinance(method) && amt > 0) {
+        prevEl.style.display = 'block';
+        prevEl.innerText = 'আপনি পাবেন: $' + calcBinanceUsd(amt).toFixed(2) + ' USD (Binance)';
+      } else {
+        prevEl.style.display = 'none';
+      }
+    }
+
+    function updateTextElements() {
+      const sym = appState.config.currencySymbol || 'TK';
+      const limit = Number(appState.config.dailyAdLimit || 100);
+      const slotReward = Number(appState.config.slotCompleteReward != null ? appState.config.slotCompleteReward : (appState.config.adReward != null ? appState.config.adReward : 12));
+      document.getElementById('u-bal').innerText = Number(appState.user.balance || 0).toFixed(2);
+      document.getElementById('u-earn').innerText = Number(appState.user.totalEarned || 0).toFixed(2);
+      document.getElementById('u-ref').innerText = String(appState.user.referrals || 0);
+      document.querySelectorAll('.currency').forEach(el => { el.innerText = sym; });
+      document.getElementById('ad-limit-txt').innerText = String(limit);
+      document.getElementById('ad-limit-txt-2').innerText = String(limit);
+      document.getElementById('ad-reward-txt').innerText = slotReward + ' ' + sym + (slotReward === 12 ? ' (১২ টাকা)' : '');
+      document.getElementById('ref-link-text').innerText = getRefLink();
+      document.getElementById('ref-bonus-txt').innerText = (appState.config.refBonus || 5) + ' ' + sym;
+      document.getElementById('bonusAmt').innerText = String(appState.config.dailyBonusAmount || 20);
+      document.getElementById('sum-bkash').innerText = getMethodMin('bkash') + ' ' + sym;
+      document.getElementById('sum-nagad').innerText = getMethodMin('nagad') + ' ' + sym;
+      document.getElementById('sum-binance').innerText = getMethodMin('binance') + ' ' + sym;
+
+      const DEFAULT_METHODS = ['বিকাশ (bKash)', 'নগদ (Nagad)', 'বাইনান্স (Binance)'];
+      const wdSel = document.getElementById('wd-method');
+      const currentVal = wdSel.value;
+      wdSel.innerHTML = '<option value="">Select Method</option>';
+      const methods = (Array.isArray(appState.config.paymentMethods) && appState.config.paymentMethods.length > 0)
+        ? appState.config.paymentMethods
+        : DEFAULT_METHODS;
+      methods.forEach(m => {
+        const opt = document.createElement('option');
+        opt.value = m;
+        opt.innerText = m;
+        if (currentVal === m) opt.selected = true;
+        wdSel.appendChild(opt);
+      });
+      onWithdrawMethodChange();
+      renderReferredList();
+    }
+
+    function renderReferredList() {
+      const listEl = document.getElementById('ref-history-list');
+      const countEl = document.getElementById('ref-list-count');
+      if (!listEl || !countEl) return;
+      const sym = appState.config.currencySymbol || 'TK';
+      const refBonus = Number(appState.config.refBonus != null ? appState.config.refBonus : 5);
+      const rawMap = (appState.user && appState.user.referredList) ? appState.user.referredList : {};
+      const entries = Object.values(rawMap)
+        .filter(item => item && item.id != null)
+        .sort((a, b) => Number(a.joinedAt || 0) - Number(b.joinedAt || 0));
+      const totalRefs = Math.max(Number((appState.user && appState.user.referrals) || 0), entries.length);
+      countEl.innerText = 'মোট ' + totalRefs + ' জন';
+
+      if (entries.length === 0) {
+        listEl.innerHTML = '<div class="ref-empty">'
+          + (totalRefs > 0
+            ? ('আপনার একাউন্টে আগে থেকে ' + totalRefs + 'টি রেফার কাউন্ট রয়েছে। নতুন কেউ আপনার রেফার লিংকে জয়েন করলে সিরিয়াল অনুযায়ী তাদের নাম ও বোনাস এখানে দেখাবে।')
+            : ('এখনো কেউ আপনার রেফার লিংকে জয়েন করেনি। বন্ধুরা বটে জয়েন করলেই এখানে সিরিয়াল অনুযায়ী নাম এবং +' + escHtml(refBonus) + ' ' + escHtml(sym) + ' বোনাস দেখাবে।'))
+          + '</div>';
+        return;
+      }
+
+      let html = '<div class="ref-user-list">';
+      entries.forEach((entry, idx) => {
+        const pic = escHtml(entry.photo || FALLBACK_AVATAR);
+        const name = escHtml(entry.name || 'User');
+        const bonusVal = Number(entry.bonus != null ? entry.bonus : refBonus);
+        let dateTxt = '';
+        try {
+          if (entry.joinedAt) {
+            dateTxt = ' • ' + new Date(entry.joinedAt).toLocaleDateString('bn-BD', { day: 'numeric', month: 'short' });
+          }
+        } catch (e) {}
+        html += '<div class="ref-user-row">'
+          + '<div class="ref-user-left">'
+          + '<span class="ref-serial">' + (idx + 1) + '</span>'
+          + '<img src="' + pic + '" class="ref-user-avatar" onerror="this.src=FALLBACK_AVATAR" alt="' + name + '">'
+          + '<div class="ref-user-meta">'
+          + '<div class="ref-user-name">' + name + '</div>'
+          + '<div class="ref-user-sub">ID: ' + escHtml(entry.id) + escHtml(dateTxt) + '</div>'
+          + '</div>'
+          + '</div>'
+          + '<div class="ref-bonus-wrap">'
+          + '<div class="ref-bonus-badge"><i class="fas fa-check-circle"></i> +' + escHtml(bonusVal) + ' ' + escHtml(sym) + '</div>'
+          + '<div class="ref-bonus-note">রেফার বোনাস পেয়েছেন</div>'
+          + '</div>'
+          + '</div>';
+      });
+      html += '</div>';
+      listEl.innerHTML = html;
+    }
+
+    function renderAds() {
+      const el = document.getElementById('ad-area');
+      el.innerHTML = '';
+      const slots = appState.config.adSlots || [];
+      const limit = Number(appState.config.dailyAdLimit || 100);
+      const slotReward = Number(appState.config.slotCompleteReward != null ? appState.config.slotCompleteReward : (appState.config.adReward != null ? appState.config.adReward : 12));
+      const sym = appState.config.currencySymbol || 'TK';
+      const icons = ['fa-play', 'fa-circle-play', 'fa-bolt', 'fa-gem'];
+
+      for (let i = 0; i < 4; i++) {
+        const slot = slots[i];
+        const done = (appState.user.dailyAds && appState.user.dailyAds[i]) ? appState.user.dailyAds[i] : 0;
+        const max = done >= limit;
+        const configured = slot && slot.network && slot.network !== 'none';
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'ad-card slot-' + (i + 1) + (max ? ' disabled' : '');
+        btn.disabled = max;
+        btn.onclick = () => {
+          if (!configured) { toast('Ad Slot ' + (i + 1) + ' এখনও Admin Panel থেকে সেট করা হয়নি।'); return; }
+          if (!max) watchAd(i);
+        };
+        btn.innerHTML = '<div class="ad-inner"><i class="fas ' + icons[i] + ' slot-ico"></i><h4>Ad Slot ' + (i + 1) + '</h4><div class="reward-row"><i class="fas fa-coins coin-ico"></i> +' + slotReward + ' ' + sym + '</div><div class="progress-txt" id="slot-prog-' + i + '">' + done + '/' + limit + ' Watched</div></div>';
+        el.appendChild(btn);
+      }
+    }
+
+    function formatAdError(network, err, blockId) {
+      const raw = (err && typeof err === 'object')
+        ? (err.description || err.message || err.error || err.reason || '')
+        : String(err || '');
+      const text = String(raw || '').trim();
+      const lower = text.toLowerCase();
+      if (lower === 'ad closed' || lower.includes('user closed') || lower.includes('not completed')) {
+        return 'Ad Closed';
+      }
+      if (network === 'adsun' && (lower.includes('wrong referer') || lower.includes('platform app url') || lower.includes('not equal to') || lower.includes('not allowed to show ads'))) {
+        return 'Adsun Block ID (' + (blockId || '50436') + ') এই ডোমেইনের [' + window.location.origin + '] জন্য অনুমোদিত নয় — Adsun প্যানেলে বর্তমান ডোমেইন দিয়ে নতুন Block ID তৈরি করে Admin Panel-এ বসান।';
+      }
+      if (network === 'adsun' && lower.includes('unable to retrieve launch parameters')) {
+        return 'Adsun অ্যাড শুধু টেলিগ্রাম বট থেকে ওপেন করলে কাজ করবে।';
+      }
+      return text || 'Failed / Ad Blocked';
+    }
+
+    const slotLocks = {};
+    async function watchAd(i) {
+      if (!db || slotLocks[i]) return;
+      slotLocks[i] = true;
+      const progEl = document.getElementById('slot-prog-' + i);
+      const prevProg = progEl ? progEl.innerText : '';
+      if (progEl) progEl.innerText = 'লোড হচ্ছে...';
+      const slot = appState.config.adSlots[i];
+      let optimisticDone = false;
+      try {
+        toast('Loading Ad...');
+        if (slot.network === 'monetag') {
+          if (typeof window['show_' + slot.id] === 'function') await window['show_' + slot.id]();
+          else throw new Error('Ad loading');
+        } else if (slot.network === 'gigapub') {
+          const cleanId = String(slot.id || '').trim();
+          if (!cleanId) throw new Error('Admin Panel থেকে GigaPub Project ID সেট করুন!');
+          if (!isGigapubReady(cleanId)) {
+            await ensureGigapubLoaded(cleanId);
+          }
+          if (typeof window.showGiga !== 'function') throw new Error('GigaPub স্ক্রিপ্ট লোড হয়নি (Project ID বা AdBlocker চেক করুন)');
+          const res = await window.showGiga();
+          if (res && typeof res === 'object' && res.done === false) throw new Error('Ad Closed');
+        } else if (slot.network === 'adsgram') {
+          if (typeof window.Adsgram === 'undefined') throw new Error('Ad loading');
+          const adCtrl = window.Adsgram.init({ blockId: slot.id ? String(slot.id) : '23393' });
+          const res = await adCtrl.show();
+          if (!res || res.done !== true) throw new Error('Ad Closed');
+        } else if (slot.network === 'adsun') {
+          if (typeof window.Adsun === 'undefined' || typeof window.Adsun.init !== 'function') throw new Error('Ad loading');
+          const blockId = slot.id ? String(slot.id) : '50436';
+          const AdController = window.Adsun.init({ blockId: blockId });
+          if (typeof AdController.addEventListener === 'function') {
+            try { AdController.addEventListener('onError', () => {}); } catch (e) {}
+          }
+          try {
+            const res = await AdController.show();
+            if (res && typeof res === 'object' && res.done === false) throw new Error('Ad Closed');
+          } catch (adsunErr) {
+            throw new Error(formatAdError('adsun', adsunErr, blockId));
+          }
+        }
+        const limit = Number(appState.config.dailyAdLimit || 100);
+        const slotReward = Number(appState.config.slotCompleteReward != null ? appState.config.slotCompleteReward : (appState.config.adReward != null ? appState.config.adReward : 12));
+        const sym = appState.config.currencySymbol || 'TK';
+        const newAds = Object.assign({}, appState.user.dailyAds || {});
+        const newDone = Number(newAds[i] || 0) + 1;
+        newAds[i] = newDone;
+        const payload = { dailyAds: newAds };
+        if (newDone >= limit) {
+          payload.balance = roundNum((appState.user.balance || 0) + slotReward);
+          payload.totalEarned = roundNum((appState.user.totalEarned || 0) + slotReward);
+          appState.user.balance = payload.balance;
+          appState.user.totalEarned = payload.totalEarned;
+        }
+        appState.user.dailyAds = newAds;
+        optimisticDone = true;
+        slotLocks[i] = false;
+        updateTextElements();
+        renderAds();
+        if (newDone >= limit) {
+          toast('অভিনন্দন! ১০০টি অ্যাড কমপ্লিট হয়েছে, +' + slotReward + ' ' + sym + ' যোগ হয়েছে!');
+        } else {
+          toast('অ্যাড দেখা হয়েছে (' + newDone + '/' + limit + ')! ১০০টি কমপ্লিট হলে ' + slotReward + ' ' + sym + ' পাবেন।');
+        }
+        db.ref('users/' + appState.user.id).update(payload).catch(() => {
+          toast('নেটওয়ার্ক সমস্যার কারণে অ্যাড কাউন্ট সেভ হতে দেরি হয়েছে।');
+        });
+      } catch (e) {
+        const msg = e && e.message ? String(e.message) : '';
+        if (msg === 'Ad Closed') {
+          toast('Ad Closed!');
+        } else if (msg && msg !== 'Ad loading') {
+          toast(msg);
+        } else {
+          toast('Failed / Ad Blocked');
+        }
+      } finally {
+        slotLocks[i] = false;
+        if (!optimisticDone) {
+          const curProg = document.getElementById('slot-prog-' + i);
+          if (curProg && curProg.innerText === 'লোড হচ্ছে...') {
+            curProg.innerText = prevProg;
+          }
+        }
+      }
+    }
+
+    function renderTasks() {
+      const el = document.getElementById('task-area');
+      el.innerHTML = '';
+      const tasks = appState.config.webTasks || {};
+      const sym = appState.config.currencySymbol || 'TK';
+      const keys = Object.keys(tasks).filter(k => !(appState.user.taskHistory && appState.user.taskHistory[k]));
+
+      if (keys.length === 0) {
+        el.innerHTML = '<div style="text-align:center;color:#64748b;font-size:.85rem;padding:16px;">No tasks available right now.</div>';
+        return;
+      }
+
+      keys.forEach(k => {
+        const t = tasks[k];
+        const row = document.createElement('div');
+        row.className = 'task-item';
+        row.innerHTML = '<div class="task-left"><img src="' + escHtml(t.icon || FALLBACK_AVATAR) + '" onerror="this.src=FALLBACK_AVATAR" class="task-icon"><div class="task-info"><h4>' + escHtml(t.name) + '</h4><small>+' + escHtml(t.reward) + ' ' + escHtml(sym) + '</small></div></div><button id="btn-' + escHtml(k) + '" class="btn-act btn-start" onclick="runTask(\'' + escHtml(k) + '\')">Start</button>';
+        el.appendChild(row);
+      });
+    }
+
+    function runTask(id) {
+      const t = appState.config.webTasks[id];
+      if (!t || !t.url) return toast('Task link unavailable');
+      openSafeUrl(t.url);
+      const btn = document.getElementById('btn-' + id);
+      let s = 15; btn.className = 'btn-act btn-wait'; btn.disabled = true;
+      const iv = setInterval(() => {
+        btn.innerText = s + 's'; s--;
+        if (s < 0) {
+          clearInterval(iv);
+          btn.className = 'btn-act btn-claim';
+          btn.disabled = false;
+          btn.innerText = 'Claim';
+          btn.onclick = () => claimTask(id, t);
+        }
+      }, 1000);
+    }
+
+    async function claimTask(id, t) {
+      if (!db || (appState.user.taskHistory && appState.user.taskHistory[id])) return;
+      const newBal = roundNum((appState.user.balance || 0) + Number(t.reward));
+      const newEarn = roundNum((appState.user.totalEarned || 0) + Number(t.reward));
+      const th = Object.assign({}, appState.user.taskHistory || {}); th[id] = true;
+      await db.ref('users/' + appState.user.id).update({ balance: newBal, totalEarned: newEarn, taskHistory: th });
+      toast('Claimed Successfully!');
+    }
+
+    function showBonus() {
+      if (appState.user.dailyBonusDate === todayStr()) {
+        toast('আজকের বোনাস আগেই নেওয়া হয়েছে!');
+        return;
+      }
+      document.getElementById('bonusOverlay').classList.add('show');
+      document.getElementById('app').classList.add('blurred');
+    }
+
+    function hideBonus() {
+      document.getElementById('bonusOverlay').classList.remove('show');
+      document.getElementById('app').classList.remove('blurred');
+    }
+
+    async function claimDailyBonus() {
+      if (!db) return toast('Database unavailable');
+      const btn = document.getElementById('btnClaimBonus');
+      const btnCancel = document.getElementById('btnCancelBonus');
+      const subText = document.getElementById('bonusSubText');
+      btn.disabled = true; btnCancel.disabled = true;
+
+      try {
+        const slots = appState.config.adSlots || [];
+        const adsunSlot = slots.find(s => s && s.network === 'adsun' && s.id);
+        const agSlot = slots.find(s => s && s.network === 'adsgram' && s.id);
+        const gigaSlot = slots.find(s => s && s.network === 'gigapub' && s.id);
+        const primarySlot = adsunSlot || agSlot || gigaSlot;
+        const mtSlot = slots.find(s => s && s.network === 'monetag' && s.id);
+
+        if (primarySlot && primarySlot.id) {
+          if (primarySlot.network === 'adsun') {
+            subText.innerText = '১ম অ্যাড লোড হচ্ছে (Adsun)...';
+            if (typeof window.Adsun === 'undefined' || typeof window.Adsun.init !== 'function') throw new Error('Ad Network Not Ready');
+            const blockId = String(primarySlot.id);
+            const AdController = window.Adsun.init({ blockId: blockId });
+            if (typeof AdController.addEventListener === 'function') {
+              try { AdController.addEventListener('onError', () => {}); } catch (e) {}
+            }
+            try {
+              const res = await AdController.show();
+              if (res && typeof res === 'object' && res.done === false) throw new Error('Ad Closed');
+            } catch (adsunErr) {
+              throw new Error(formatAdError('adsun', adsunErr, blockId));
+            }
+          } else if (primarySlot.network === 'gigapub') {
+            subText.innerText = '১ম অ্যাড লোড হচ্ছে (GigaPub)...';
+            const cleanId = String(primarySlot.id).trim();
+            if (typeof window.showGiga !== 'function' || window.__gigaLoadedProjectId !== cleanId) {
+              await ensureGigapubLoaded(cleanId);
+            }
+            const res = await window.showGiga();
+            if (res && typeof res === 'object' && res.done === false) throw new Error('Ad Closed');
+          } else {
+            subText.innerText = '১ম অ্যাড লোড হচ্ছে (Adsgram)...';
+            if (typeof window.Adsgram === 'undefined') throw new Error('Ad Network Not Ready');
+            const adCtrl = window.Adsgram.init({ blockId: String(primarySlot.id) });
+            const res = await adCtrl.show();
+            if (!res || res.done !== true) throw new Error('Ad Closed');
+          }
+        }
+
+        if (mtSlot && mtSlot.id) {
+          subText.innerText = '২য় অ্যাড লোড হচ্ছে (Monetag)...';
+          if (typeof window['show_' + mtSlot.id] === 'function') await window['show_' + mtSlot.id]();
+          else throw new Error('Ad Network Not Ready');
+        }
+
+        const amt = Number(appState.config.dailyBonusAmount || 20);
+        const newBal = roundNum((appState.user.balance || 0) + amt);
+        const newEarn = roundNum((appState.user.totalEarned || 0) + amt);
+        await db.ref('users/' + appState.user.id).update({ balance: newBal, totalEarned: newEarn, dailyBonusDate: todayStr() });
+        hideBonus();
+        toast('বোনাস ক্লেইম সফল! +' + amt);
+      } catch (e) {
+        toast(e && e.message === 'Ad Closed' ? 'অ্যাডটি সম্পূর্ণ দেখেননি, বোনাস বাতিল।' : 'অ্যাড লোড হতে সমস্যা হয়েছে, আবার চেষ্টা করুন।');
+      } finally {
+        btn.disabled = false; btnCancel.disabled = false;
+      }
+    }
+
+    async function requestWithdraw() {
+      if (!db) return toast('Database unavailable');
+      const method = document.getElementById('wd-method').value;
+      const account = document.getElementById('wd-account').value.trim();
+      const amount = Number(document.getElementById('wd-amount').value);
+      const minWd = getMethodMin(method);
+
+      if (!method || !account || !amount) return toast('Fill all fields');
+      if (amount < minWd) return toast('Minimum for ' + method + ' is ' + minWd);
+      if (amount > appState.user.balance) return toast('Insufficient balance');
+
+      try {
+        const wdId = 'WD' + Date.now();
+        const wdPayload = {
+          userId: appState.user.id,
+          userName: appState.user.name || 'User',
+          method: method,
+          account: account,
+          amount: amount,
+          status: 'pending',
+          timestamp: Date.now()
+        };
+        if (isBinance(method)) {
+          wdPayload.usdAmount = calcBinanceUsd(amount);
+        }
+        await db.ref('withdrawals/' + wdId).set(wdPayload);
+        await db.ref('users/' + appState.user.id).update({ balance: roundNum(appState.user.balance - amount) });
+        document.getElementById('wd-account').value = '';
+        document.getElementById('wd-amount').value = '';
+        updateBinancePreview();
+        toast('Withdraw Request Sent Successfully!');
+      } catch (e) {
+        toast('Error Processing Request');
+      }
+    }
+
+    function getRefLink() {
+      const bot = String(appState.config.botUsername || 'EarningKingBot').replace(/^@/, '').replace(/\s+/g, '');
+      const shortName = appState.config.miniAppShortName !== undefined ? String(appState.config.miniAppShortName).replace(/^\/+|\/+$/g, '').replace(/\s+/g, '') : 'app';
+      return shortName
+        ? ('https://t.me/' + bot + '/' + shortName + '?startapp=' + appState.user.id)
+        : ('https://t.me/' + bot + '?startapp=' + appState.user.id);
+    }
+    function copyLink() {
+      navigator.clipboard.writeText(getRefLink()).then(() => toast('Link Copied!')).catch(() => toast('Copy failed'));
+    }
+    async function claimReferralReward(rawRefInput, isManual) {
+      if (!db) {
+        if (isManual) toast('Database unavailable');
+        return false;
+      }
+      const normalized = normalizeRefInput(rawRefInput);
+      if (isManual && !normalized) {
+        toast('সঠিক Referrer ID বা রেফার লিংক দিন।');
+        return false;
+      }
+      if (appState.user && appState.user.referralRewarded) {
+        clearStoredRef();
+        if (isManual) toast('আপনার একাউন্টে আগেই রেফার ক্লেইম করা হয়েছে।');
+        return false;
+      }
+      if (normalized && String(normalized) === String(tgUser.id)) {
+        if (isManual) toast('নিজের ID রেফার কোড হিসেবে দেওয়া যাবে না!');
+        return false;
+      }
+      const existingRefBy = (appState.user && appState.user.referredBy) ? String(appState.user.referredBy) : '';
+      const effectiveRefBy = normalized || existingRefBy || null;
+      if (!effectiveRefBy || String(effectiveRefBy) === String(tgUser.id)) {
+        if (isManual) toast('রেফার প্রসেস করা যায়নি।');
+        return false;
+      }
+      if (existingRefBy && existingRefBy !== String(effectiveRefBy)) {
+        if (isManual) toast('আপনার একাউন্টে আগেই অন্য Referrer সেট করা আছে।');
+        return false;
+      }
+
+      const today = todayStr();
+      const userRef = db.ref('users/' + tgUser.id);
+      const refUserRef = db.ref('users/' + effectiveRefBy);
+      try {
+        const refSnap = await refUserRef.once('value');
+        if (!refSnap.exists()) {
+          if (isManual) toast('এই Referrer ID খুঁজে পাওয়া যায়নি। বন্ধুকে আগে অ্যাপটি ওপেন করতে বলুন।');
+          return false;
+        }
+        const claimTx = await userRef.transaction(cur => {
+          if (!cur) return cur;
+          if (cur.referralRewarded) return;
+          if (cur.referredBy && String(cur.referredBy) !== String(effectiveRefBy)) return;
+          return Object.assign({}, cur, {
+            referredBy: String(effectiveRefBy),
+            referralRewarded: true
+          });
+        });
+        if (!claimTx.committed) {
+          if (isManual) toast('রেফার ইতিমধ্যে ক্লেইম করা হয়েছে বা আপডেট ব্যর্থ হয়েছে।');
+          return false;
+        }
+        try {
+          const cSnap = await db.ref('config').once('value');
+          const rBonus = (cSnap.exists() && cSnap.val().refBonus) ? Number(cSnap.val().refBonus) : 5;
+          const month = today.slice(0, 7);
+          const buildRefUpd = r => {
+            const dMap = Object.assign({}, (r && r.dailyRefCount) || {});
+            const mMap = Object.assign({}, (r && r.monthlyRefCount) || {});
+            dMap[today] = Number(dMap[today] || 0) + 1;
+            mMap[month] = Number(mMap[month] || 0) + 1;
+            return {
+              referrals: Number((r && r.referrals) || 0) + 1,
+              balance: roundNum(Number((r && r.balance) || 0) + rBonus),
+              totalEarned: roundNum(Number((r && r.totalEarned) || 0) + rBonus),
+              dailyRefCount: dMap,
+              monthlyRefCount: mMap
+            };
+          };
+          const refTx = await refUserRef.transaction(r => {
+            if (!r) return r;
+            return Object.assign({}, r, buildRefUpd(r));
+          });
+          if (!refTx.committed) {
+            const freshRef = await refUserRef.once('value');
+            if (!freshRef.exists()) throw new Error('Referrer missing');
+            await refUserRef.update(buildRefUpd(freshRef.val()));
+          }
+          await db.ref('users/' + effectiveRefBy + '/referredList/' + tgUser.id).set({
+            id: String(tgUser.id),
+            name: (tgUser && tgUser.first_name) ? String(tgUser.first_name) : 'User',
+            photo: (tgUser && tgUser.photo_url) ? String(tgUser.photo_url) : '',
+            bonus: rBonus,
+            joinedAt: Date.now()
+          });
+          clearStoredRef();
+          return true;
+        } catch (refUpdateErr) {
+          await userRef.update({ referralRewarded: false });
+          console.error('Referrer credit failed:', refUpdateErr);
+          return false;
+        }
+      } catch (refErr) {
+        console.error('Referral error:', refErr);
+        return false;
+      }
+    }
+    function shareLink() {
+      const url = 'https://t.me/share/url?url=' + encodeURIComponent(getRefLink()) + '&text=Join%20Now!';
+      openSafeUrl(url);
+    }
+    function openTutorial() {
+      if (!appState.config.tutorialLink) return toast('No tutorial available');
+      openSafeUrl(appState.config.tutorialLink);
+    }
+    function openSupport() {
+      if (!appState.config.supportLink) return toast('No support link configured');
+      openSafeUrl(appState.config.supportLink);
+    }
+
+    let leaderMode = 'daily';
+    let cachedAllUsers = [];
+
+    function setLeaderMode(mode, btn) {
+      leaderMode = mode;
+      document.querySelectorAll('.lb-tab').forEach(b => {
+        b.style.background = 'transparent';
+        b.style.color = '#475569';
+      });
+      if (btn) { btn.style.background = '#fff'; btn.style.color = '#4f46e5'; }
+      document.getElementById('lb-heading').innerText =
+        mode === 'daily' ? 'Daily Top Referrers' : (mode === 'monthly' ? 'Monthly Top Referrers' : 'Top 10 Earners');
+      renderLeaderboard();
+    }
+
+    function renderLeaderboard() {
+      const sym = appState.config.currencySymbol || 'TK';
+      const today = todayStr();
+      const month = today.slice(0, 7);
+      let users = [];
+
+      if (leaderMode === 'daily') {
+        users = cachedAllUsers
+          .filter(u => u && u.dailyRefCount && Number(u.dailyRefCount[today] || 0) > 0)
+          .sort((a, b) => Number((b.dailyRefCount && b.dailyRefCount[today]) || 0) - Number((a.dailyRefCount && a.dailyRefCount[today]) || 0))
+          .slice(0, 10);
+      } else if (leaderMode === 'monthly') {
+        users = cachedAllUsers
+          .filter(u => u && u.monthlyRefCount && Number(u.monthlyRefCount[month] || 0) > 0)
+          .sort((a, b) => Number((b.monthlyRefCount && b.monthlyRefCount[month]) || 0) - Number((a.monthlyRefCount && a.monthlyRefCount[month]) || 0))
+          .slice(0, 10);
+      } else {
+        users = cachedAllUsers
+          .filter(u => u && Number(u.balance || 0) > 0)
+          .sort((a, b) => Number(b.balance || 0) - Number(a.balance || 0))
+          .slice(0, 10);
+      }
+
+      let p1 = '', p2 = '', p3 = '', listHtml = '';
+      users.forEach((u, i) => {
+        const pic = escHtml(u.photo || FALLBACK_AVATAR);
+        const name = escHtml(u.name ? String(u.name).substring(0, 10) : 'User');
+        const bal = Number(u.balance || 0).toFixed(2);
+        const totalRefs = u.referrals || 0;
+        const primary = leaderMode === 'daily'
+          ? (Number((u.dailyRefCount && u.dailyRefCount[today]) || 0) + ' Refs Today')
+          : leaderMode === 'monthly'
+            ? (Number((u.monthlyRefCount && u.monthlyRefCount[month]) || 0) + ' Refs Month')
+            : (bal + ' ' + escHtml(sym));
+        const secondary = leaderMode === 'earners' ? (totalRefs + ' Refs') : (bal + ' ' + escHtml(sym) + ' · ' + totalRefs + ' Total');
+        const stats = '<div style="font-size:.72rem;font-weight:700;color:#6C5CE7;">' + primary + '</div><div style="font-size:.66rem;font-weight:600;color:#64748b;">' + secondary + '</div>';
+
+        if (i === 0) p1 = '<div class="podium-item rank-1"><i class="fas fa-crown crown"></i><img src="' + pic + '" class="podium-img" onerror="this.src=FALLBACK_AVATAR"><div class="rank-name">' + name + '</div>' + stats + '</div>';
+        else if (i === 1) p2 = '<div class="podium-item rank-2"><i class="fas fa-crown crown"></i><img src="' + pic + '" class="podium-img" onerror="this.src=FALLBACK_AVATAR"><div class="rank-name">' + name + '</div>' + stats + '</div>';
+        else if (i === 2) p3 = '<div class="podium-item rank-3"><i class="fas fa-crown crown"></i><img src="' + pic + '" class="podium-img" onerror="this.src=FALLBACK_AVATAR"><div class="rank-name">' + name + '</div>' + stats + '</div>';
+        else {
+          listHtml += '<div class="leader-row"><div class="leader-left"><span>#' + (i + 1) + '</span><img src="' + pic + '" onerror="this.src=FALLBACK_AVATAR"><span>' + name + '</span></div><div style="text-align:right;"><div style="font-size:.8rem;font-weight:700;color:#6C5CE7;">' + primary + '</div><div style="font-size:.7rem;font-weight:600;color:#64748b;">' + secondary + '</div></div></div>';
+        }
+      });
+      const podiumEl = document.getElementById('podium-area');
+      podiumEl.innerHTML = p2 + p1 + p3;
+      podiumEl.style.display = users.length === 0 ? 'none' : 'flex';
+      const emptyTxt = leaderMode === 'daily' ? 'আজকে এখনো কোনো রেফার হয়নি।' : (leaderMode === 'monthly' ? 'এই মাসে এখনো কোনো রেফার হয়নি।' : 'No earners yet.');
+      document.getElementById('leader-list-area').innerHTML = listHtml || (users.length === 0 ? '<div style="text-align:center;color:#64748b;margin-top:18px;">' + emptyTxt + '</div>' : '');
+    }
+
+    async function loadLeaderboard() {
+      if (!db) return;
+      try {
+        const snap = await db.ref('users').once('value');
+        cachedAllUsers = [];
+        snap.forEach(child => { cachedAllUsers.push(child.val()); });
+        renderLeaderboard();
+      } catch (e) {
+        toast('Unable to load leaderboard');
+      }
+    }
+
+    window.onload = () => {
+      document.getElementById('u-name').innerText = tgUser.first_name || 'Guest User';
+      document.getElementById('u-id').innerText = 'ID: ' + tgUser.id;
+      if (tgUser.photo_url) document.getElementById('u-img').src = tgUser.photo_url;
+
+      const safetyTimer = setTimeout(() => {
+        bootApp('Firebase connection timed out. Check Realtime Database URL and Rules.');
+      }, 5000);
+
+      if (!db) {
+        clearTimeout(safetyTimer);
+        bootApp('Firebase SDK failed to initialize.');
+        return;
+      }
+
+      db.ref('config').on('value', snap => {
+        if (snap.exists()) {
+          appState.config = Object.assign({}, DEFAULT_BOT_CONFIG, snap.val() || {});
+          preloadAds();
+          if (isBooted) { updateTextElements(); renderAds(); renderTasks(); }
+        }
+      }, err => {
+        console.error('Config read error:', err);
+      });
+
+      const userRef = db.ref('users/' + tgUser.id);
+      userRef.once('value').then(async snap => {
+        const today = todayStr();
+        const candidateRefBy = extractRefBy(tgUser.id);
+        let existingUser = snap.exists() ? snap.val() : null;
+
+        if (!existingUser) {
+          appState.user = {
+            id: tgUser.id,
+            name: tgUser.first_name,
+            photo: tgUser.photo_url || '',
+            balance: 0,
+            totalEarned: 0,
+            referrals: 0,
+            referredBy: candidateRefBy || '',
+            referralRewarded: false,
+            dailyAds: {},
+            taskHistory: {},
+            lastActive: today,
+            dailyBonusDate: ''
+          };
+          await userRef.set(appState.user);
+          existingUser = appState.user;
+        }
+
+        appState.user = existingUser;
+        if (!appState.user.dailyAds) appState.user.dailyAds = {};
+        if (!appState.user.taskHistory) appState.user.taskHistory = {};
+        if (appState.user.lastActive !== today) {
+          appState.user.dailyAds = {};
+          userRef.update({ dailyAds: {}, lastActive: today }).catch(() => {});
+        }
+        clearTimeout(safetyTimer);
+        bootApp();
+
+        if (!existingUser.referralRewarded) {
+          claimReferralReward(candidateRefBy || existingUser.referredBy, false).then(refOk => {
+            if (refOk) {
+              toast('রেফার সফল হয়েছে! আপনার বন্ধুকে বোনাস যোগ হয়েছে।');
+            }
+          }).catch(() => {});
+        }
+
+        userRef.on('value', async liveSnap => {
+          clearTimeout(safetyTimer);
+          if (liveSnap.exists()) {
+            appState.user = liveSnap.val();
+            if (!appState.user.dailyAds) appState.user.dailyAds = {};
+            if (!appState.user.taskHistory) appState.user.taskHistory = {};
+            if (appState.user.lastActive !== today) {
+              await userRef.update({ dailyAds: {}, lastActive: today });
+              appState.user.dailyAds = {};
+            }
+            updateTextElements();
+            renderAds();
+            renderTasks();
+            bootApp();
+          }
+        }, err => {
+          clearTimeout(safetyTimer);
+          bootApp('Database permission denied. Please publish Firebase Realtime Database Rules.');
+        });
+      }).catch(err => {
+        clearTimeout(safetyTimer);
+        const msg = (err && String(err.message || err).toLowerCase().includes('permission'))
+          ? 'Firebase Realtime Database Rules ব্লক করছে (Permission denied)। Firebase Console -> Realtime Database -> Rules থেকে পাবলিশ করুন।'
+          : 'Database error: ' + (err && err.message ? err.message : 'Connection failed');
+        bootApp(msg);
+      });
+    };
+  </script>
+</body>
+</html>
